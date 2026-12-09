@@ -1,0 +1,22 @@
+{
+  "id": "./omnipresence.html",
+  "name": "SYSTEM: Awakening",
+  "short_name": "SYSTEM",
+  "start_url": "./omnipresence.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080f20",
+  "theme_color": "#080f20",
+  "icons": [
+    {
+      "src": "system-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "system-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
